@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SME South Africa: The SME Brief, a home of its own</title>
+<meta name="description" content="Decision paper: moving the SME Brief newsletter to smebrief.co.za.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light only">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light only;--navy:#0a2c3d;--red:#9c1c1f;--ink:#222b33;--mut:#5f6b76;--line:#e2e8f0;--tint:#f6f8fa;--soft:#fbeeee;--teal:#2f7d8c;--green:#0E8A4F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 Roboto,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.num{font-family:Oswald,'Arial Narrow',Arial,sans-serif;letter-spacing:.2px}
+a{color:var(--red)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:60px 0;border-bottom:1px solid var(--line)}
+section.alt{background:var(--tint)}
+.eyebrow{font:700 12px/1 Roboto,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:600;color:var(--navy);line-height:1.15;margin-bottom:12px}
+h3{font-size:21px;font-weight:600;color:var(--navy);margin:30px 0 8px}
+p{margin:0 0 14px}
+.lede{color:var(--mut);max-width:760px;font-size:17px}
+/* cover */
+.cover{min-height:92vh;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,#0a2c3d 0%,#0d3a50 60%,#123f57 100%);color:#fff;border-top:8px solid var(--red);padding:56px 0}
+.cover img{width:200px;height:auto;margin-bottom:56px;background:#fff;border-radius:12px;padding:12px 16px}
+.cover h1{font-size:clamp(38px,6.4vw,76px);font-weight:700;line-height:1.02;text-transform:uppercase;max-width:900px}
+.cover h1 span{color:#ff8a8d}
+.cover .rule{width:84px;height:5px;background:var(--red);border-radius:3px;margin:28px 0 22px}
+.cover .sub{font-size:clamp(17px,2vw,21px);color:#cfdbe1;max-width:760px}
+.cover .meta{margin-top:40px;font-size:14px;color:#9fb4c0;display:flex;gap:28px;flex-wrap:wrap}
+.cover .meta b{display:block;color:#fff;font-size:15px}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:26px 0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;border-top:4px solid var(--navy)}
+.kpi.r{border-top-color:var(--red)}
+.kpi .num{font-size:34px;font-weight:600;color:var(--navy);line-height:1.1}
+.kpi.r .num{color:var(--red)}
+.kpi span{display:block;font-size:13.5px;color:var(--mut);margin-top:6px;line-height:1.45}
+/* answer box */
+.answer{background:var(--navy);color:#fff;border-radius:16px;padding:26px 28px;margin:22px 0}
+.answer h3{color:#fff;margin:0 0 10px;font-size:22px}
+.answer ol{padding-left:22px}.answer li{margin:8px 0;color:#e3ecf0}.answer b{color:#fff}
+/* figures */
+figure{margin:24px 0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--mut);margin-top:10px;line-height:1.55}
+figcaption b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.callout{border-left:5px solid var(--red);background:var(--soft);padding:16px 20px;border-radius:0 12px 12px 0;margin:20px 0}
+.callout.n{border-left-color:var(--navy);background:#eef3f6}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+th{background:var(--navy);color:#fff;text-align:left;padding:10px;font-weight:500}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap}
+.down{color:var(--red);font-weight:700}.up{color:var(--green);font-weight:700}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.not{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.not div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.not b{display:block;font-family:Oswald,Arial,sans-serif;font-size:19px;font-weight:600;color:var(--navy);margin-bottom:4px}
+.not p{font-size:14.5px;color:var(--mut);margin:0}
+/* live */
+.live{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:22px 24px}
+.live .head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#18a058;margin-right:8px;box-shadow:0 0 0 4px rgba(24,160,88,.18)}
+.live .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+.live .cell{background:var(--tint);border-radius:12px;padding:14px 16px}
+.live .cell .num{font-size:30px;color:var(--navy);font-weight:600}
+.live .cell small{display:block;color:var(--mut);font-size:13px}
+#spark{width:100%;height:150px;display:block}
+.shots img{border:1px solid var(--line);border-radius:10px}
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.plan div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-top:4px solid var(--red)}
+.plan h4{font-family:Oswald,Arial,sans-serif;color:var(--navy);font-size:19px;font-weight:600;margin-bottom:6px}
+.plan p,.plan li{font-size:14.5px;color:var(--ink)}
+.plan ul{padding-left:18px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.toc a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--navy);background:#fff}
+footer{padding:36px 0 60px;color:var(--mut);font-size:13.5px}
+@media(max-width:860px){.kpis,.not,.plan,.live .grid{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(max-width:560px){.kpis,.not,.plan,.live .grid{grid-template-columns:1fr}section{padding:44px 0}}
+@media print{.cover{min-height:auto}section{break-inside:avoid-page}}
+.cover .brand{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-bottom:56px}.cover .brand img{margin:0}.cover .brand .bl{height:62px;width:auto;background:none;padding:0;border-radius:0}
+.cta{display:inline-block;margin-top:30px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px}.cta:hover{background:#7d1619}
+.pages{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}.pages a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--navy);background:#fff;font-weight:500}.pages a:hover{border-color:var(--red);color:var(--red)}
+</style>
+</head>
+<body>
+
+<header class="cover">
+ <div class="w">
+  <div class="brand"><img src="img/logo-sme.png" alt="SME South Africa"><img class="bl" src="img/logo-brief-lockup-reversed.svg" alt="SME Brief"></div>
+  <h1>The SME Brief:<br><span>give the newsletter its own home</span></h1>
+  <div class="rule"></div>
+  <p class="sub">A decision paper. Our weekly newsletter lost most of its readers' clicks after October. This sets out what happened and why we propose moving it to smebrief.co.za, built on WordPress. It also covers what we would build and what we need you to approve.</p>
+  <a class="cta" href="mockup/brief-home.html">Open the clickable design &rarr;</a>
+  <div class="meta"><div><b>Decision needed</b>Go-ahead for smebrief.co.za</div><div><b>Data</b>Kit broadcast reports, Aug to 8 Dec 2026</div><div><b>Status</b>Proposal. Design ready, nothing built on the live site</div></div>
+ </div>
+</header>
+
+<section>
+ <div class="w">
+  <div class="eyebrow">Executive summary</div>
+  <h2>The newsletter is worth saving, and it works best as its own product.</h2>
+  <p class="lede">Since we moved to the membership platform, the newsletter has been doing two jobs: informing readers and selling membership. From 20 October every issue carried three sales blocks. On the main weekly list, opens fell from about 30% to 13% and clicks fell by 90%. Our funding list uses the same sender and the same tools, and it recovered within weeks. So the problem is what we send, not the technology.</p>
+  <div class="kpis">
+   <div class="kpi r"><div class="num">&minus;90%</div><span>Unique click rate on the main weekly list: 1.98% average before 20 Oct, 0.21% after</span></div>
+   <div class="kpi r"><div class="num">30% &rarr; 13%</div><span>Average open rate on the same list, 13 sends before vs 11 sends after</span></div>
+   <div class="kpi"><div class="num">26.5%</div><span>Funding list opens in Nov and Dec: same sender, no sales blocks, fully recovered</span></div>
+   <div class="kpi"><div class="num">50,000+</div><span>Subscribers on Kit. The list still grows by about 1,000 a month through member sign-ups</span></div>
+  </div>
+  <div class="answer">
+   <h3>What we are asking you to approve</h3>
+   <ol>
+    <li><b>Move the newsletter to smebrief.co.za, as your original plan had it.</b> The newsletter becomes the free front door. The membership platform becomes the "go deeper" step. Each one gets one clear job.</li>
+    <li><b>Build it on WordPress, under our control.</b> Kit stays as the sending engine for now. The website, archive, sign-up, preferences and personalisation become ours. They will not be limited by a newsletter tool's templates.</li>
+    <li><b>Fix the sending first, in December, on the list we already have.</b> One promotion per issue. Send to readers who are still engaged. Retire the inactive part of the list, keeping members and funding applicants.</li>
+   </ol>
+  </div>
+  <div class="toc">
+   <a href="#what">What happened</a><a href="#why">Why a separate home</a><a href="#build">What we build</a><a href="#compare">How it compares</a><a href="#platform">Platform</a><a href="#fix">Fix sending first</a><a href="#plan">Timeline</a><a href="#decide">Decisions and risks</a>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="what">
+ <div class="w">
+  <div class="eyebrow">What happened</div>
+  <h2>The drop started with one issue: 20 October.</h2>
+  <p class="lede">From August to mid-October the main weekly list (about 18,000 readers) was healthy. Opens ran between 25% and 43%, and between 1.5% and 2.9% of readers clicked. The issue of 20 October added three sales blocks: a funding call to action, a partner promotion and a large "Join the SME Hub" banner. Every issue since then has carried them, and readers stopped clicking.</p>
+  <figure><img src="img/c1-opens.png" alt="Open rate by send, main list against funding list">
+   <figcaption><b>Open rate by send, 18 Aug to 8 Dec 2026.</b> The main weekly list is in navy. The funding list (green) is a control group: same sender address, same Kit account and same template. It dipped in late October, then recovered to 26% to 31% in November. The main list did not recover. Red dots are the sends to the whole list, which reached 36,000 to 53,000 people at once and had the lowest opens of all.</figcaption></figure>
+  <figure><img src="img/c2-clicks.png" alt="Unique click rate by send on the main list">
+   <figcaption><b>Unique click rate on the main list.</b> Navy bars are before 20 October and red bars after. Clicks are the honest measure, because Apple Mail opens emails on the reader's behalf, which inflates open rates. Before 20 October roughly 1 reader in 50 clicked. Since then it has been about 1 in 500.</figcaption></figure>
+  <div class="two">
+   <div class="callout n"><b>Not a technical fault.</b> We checked the sending set-up for smesouthafrica.co.za and smebrief.co.za. Both pass the checks that inbox providers apply (DKIM, SPF, and DMARC at the strictest setting). The issues of 13 and 20 October went from the same sender, to the same list, on the same template. The only change was the content.</div>
+   <div class="callout"><b>Why the content matters to inboxes.</b> Gmail and Outlook watch how readers react. When most people stop opening and clicking, more of the next issue lands in Promotions or spam. Fewer people see it, so engagement falls further. Sending to the whole list of 53,000 at once, including many long-silent addresses, made this worse.</div>
+  </div>
+  <p style="font-size:14px;color:var(--mut);margin-top:8px">Note on older data: from about November 2025 to April 2026 the newsletter was sent from FluentCRM inside WordPress, not from Kit. That period is not in this chart. Everything shown here is Kit data from the same account.</p>
+ </div>
+</section>
+
+<section id="why">
+ <div class="w">
+  <div class="eyebrow">Why a separate home</div>
+  <h2>One property cannot ask for an email sign-up and a membership sign-up at the same time.</h2>
+  <p class="lede">The successful business newsletters keep the newsletter as the free product people trust. Paid or deeper products sit behind a "go deeper" step. When the newsletter lives inside the membership site, every page asks for two things, and the newsletter is the one that gets squeezed: it ends up as a sales channel for the membership.</p>
+  <div class="not">
+   <div><b>smebrief.co.za</b><p>Free. Quick to join with just an email. One job: be the most useful five minutes of a business owner's week. It is how new people first meet SME South Africa.</p></div>
+   <div><b>smesouthafrica.co.za</b><p>The membership platform: funding desk, My Business, community, events. One job: serve members who want to go deeper.</p></div>
+   <div><b>The link between them</b><p>Each issue has one "go deeper" section, the same idea The Open Letter uses. It carries one offer, chosen for that reader, never three.</p></div>
+  </div>
+  <div class="callout n" style="margin-top:24px"><b>This was the original plan.</b> Before the membership launch, newsletter traffic went to smebrief.co.za. The domain is still ours and is already verified for sending in Kit. Today it only forwards to a /newsletter/ page on the main site, where issues are mixed in with ordinary articles.</div>
+ </div>
+</section>
+
+<section class="alt" id="build">
+ <div class="w">
+  <div class="eyebrow">What we build</div>
+  <h2>A newsletter that knows its reader, not a blog with an email form.</h2>
+  <p class="lede">The full end-to-end design is ready as clickable mockups, with its own SME Brief logo: home, issue page, archive by topic, sign-up, preferences, advertising and the email itself. It uses the SME South Africa 2026 brand, the same as the new main site. These screenshots are from that design. Open any page to click through it, and use the "Preview as" switch at the bottom left to see it as a visitor or as a subscriber. The figures in it are sample content.</p>
+  <div class="pages"><a href="mockup/brief-home.html">Home</a><a href="mockup/brief-issue.html">An issue (with the 50% gate)</a><a href="mockup/brief-archive.html">Archive by topic</a><a href="mockup/brief-subscribe.html">Sign-up</a><a href="mockup/brief-preferences.html">My Brief</a><a href="mockup/brief-advertise.html">Advertise</a><a href="mockup/brief-email.html">The email</a></div>
+  <figure class="shots"><img src="img/m-home.jpg" alt="smebrief.co.za home page">
+   <figcaption><b>Home.</b> One promise, one email field, and today's Brief at the top. Readers choose from four editions: The SME Weekly (Tuesday), Funding Alerts (as soon as a fund opens), Solutions (Thursday) and Events (Friday). They also follow topics, such as cash flow, tax or funding, so each issue puts what matters to them first.</figcaption></figure>
+  <div class="two">
+   <figure class="shots"><img src="img/m-issue.jpg" alt="Issue page with reading gate">
+    <figcaption><b>Issue page.</b> Visitors read the first half free, then join with an email to read the rest (the 50% gate). Each issue has a 60-second version, a listen option, a one-tap poll and "the Tuesday Move", one action for the week. It carries at most one labelled sponsor.</figcaption></figure>
+   <figure class="shots"><img src="img/m-archive.jpg" alt="Archive by topic">
+    <figcaption><b>Archive by topic.</b> The layout learns from the best business newsletters, such as Morning Brew: a lead story, a "most read" list, topic tabs, a shelf for each topic and every past issue grouped by month. Readers follow a topic with one tap.</figcaption></figure>
+  </div>
+  <div class="two">
+   <figure class="shots"><img src="img/m-subscribe.jpg" alt="Sign-up flow, topics step">
+    <figcaption><b>Sign-up in four short steps.</b> An email is enough to join. Picking editions, topics, industry and province is optional and powers the personalisation. WhatsApp delivery is an option.</figcaption></figure>
+   <figure class="shots"><img src="img/m-prefs.jpg" alt="My Brief preferences">
+    <figcaption><b>My Brief.</b> Readers change editions, pause until January or reduce how often they hear from us, instead of unsubscribing. Fewer readers leave, and the list stays healthy.</figcaption></figure>
+  </div>
+  <div class="two">
+   <figure class="shots"><img src="img/m-email.jpg" alt="The email design">
+    <figcaption><b>The email.</b> Text first, so it looks like a letter and not an advert. It opens with a strong first line, then "Hi Thandi", the 60-second box, picks from the reader's own topics, one sponsor and the weekly move. It works in Gmail and Outlook.</figcaption></figure>
+   <figure class="shots"><img src="img/m-issue-phone.jpg" alt="Issue page on a phone" style="max-width:300px;margin:0 auto">
+    <figcaption><b>Built for the phone first.</b> Most of our readers open on a phone. Every page of the design has been checked at phone width.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section id="compare">
+ <div class="w">
+  <div class="eyebrow">How it compares</div>
+  <h2>Better than The Open Letter, because it is built for South African owners.</h2>
+  <p class="lede">The Open Letter (theopenletter.io) is a well-run founder newsletter on beehiiv, a newsletter platform. It is the benchmark you asked us to beat. Its strengths are a clean front door and a "go deeper" section. But on beehiiv, every page looks and works much like every other beehiiv newsletter. On the issue we read, a broken personal greeting showed through: the raw code instead of the reader's name.</p>
+  <div class="scroll"><table>
+   <tr><th>What the reader gets</th><th>The Open Letter (beehiiv)</th><th>SME Brief (proposed)</th></tr>
+   <tr><td>Front door and archive</td><td>Yes</td><td>Yes, with search, edition filters and "saved for later"</td></tr>
+   <tr><td>Personalised to the reader's business</td><td>No, the same issue for everyone</td><td class="up">Topics they follow come first; industry and province shape the funding alerts</td></tr>
+   <tr><td>Follow topics, browse by topic</td><td>No</td><td class="up">12 topics, one tap to follow, a topic archive for each</td></tr>
+   <tr><td>Funding alerts when a fund opens</td><td>No</td><td class="up">Funding Alerts, linked to our funding desk</td></tr>
+   <tr><td>Read, listen, 60-second version</td><td>Read only</td><td>All three</td></tr>
+   <tr><td>Polls and replies</td><td>Limited</td><td>One-tap polls in the email, results on the site</td></tr>
+   <tr><td>WhatsApp delivery</td><td>No</td><td>Optional</td></tr>
+   <tr><td>Pause instead of unsubscribe</td><td>No</td><td>Yes</td></tr>
+   <tr><td>Who owns the site and the reader data</td><td>The platform</td><td class="up">We do, on our own WordPress</td></tr>
+  </table></div>
+ </div>
+</section>
+
+<section class="alt" id="platform">
+ <div class="w">
+  <div class="eyebrow">Platform</div>
+  <h2>WordPress for the reader experience, Kit for sending.</h2>
+  <p class="lede">Earlier we used a newsletter tool for the whole job and ran into its limits. The parts that make the Brief different are personalisation by topic, funding alerts and preferences. Those need our own code and our own data, and WordPress gives us that. Sending reliably to 50,000 inboxes is a specialist job, so we leave it to Kit.</p>
+  <div class="plan">
+   <div><h4>Option A: recommended now</h4><ul><li>A separate WordPress site on smebrief.co.za, on our existing host</li><li>Kit sends the emails, as it does today; no migration of the list</li><li>Sign-ups and preferences sync to Kit automatically</li><li>The 95 past issues move across from /newsletter/</li></ul></div>
+   <div><h4>Option B: later, if it pays</h4><ul><li>Same WordPress site, but sending moves to FluentCRM plus Amazon SES</li><li>Lower cost per email at our list size, full control</li><li>More work for us on deliverability, which Kit handles today</li><li>Decide once the Brief is stable, using real costs</li></ul></div>
+   <div><h4>Not recommended</h4><ul><li>Keeping the Brief inside smesouthafrica.co.za: it keeps the two-sign-up conflict</li><li>Moving to beehiiv or a similar platform: it gives up the personalisation that makes us different</li></ul></div>
+  </div>
+  <div class="callout n" style="margin-top:22px"><b>Costs to confirm before we start.</b> We will get the hosting cost for a second WordPress site from WP Engine, and Kit's price at our list size, before any spend. Retiring inactive subscribers (next section) lowers the Kit bill, because Kit charges by the number of subscribers.</div>
+ </div>
+</section>
+
+<section id="fix">
+ <div class="w">
+  <div class="eyebrow">Fix sending first</div>
+  <h2>December: repair the list we have, before we move it.</h2>
+  <p class="lede">A new home will not help if the inboxes have already learnt to ignore us. These five steps need no new build and can start this month.</p>
+  <div class="plan">
+   <div><h4>1. One promotion per issue</h4><p>Remove the three sales blocks. At most one "go deeper" offer and one labelled sponsor.</p></div>
+   <div><h4>2. Send to engaged readers</h4><p>For the next few weeks, send only to people who opened or clicked in the last 90 days. Stop sending to the whole list at once.</p></div>
+   <div><h4>3. Retire the silent part</h4><p>About 42% of the list has not opened anything in a long time. They get a last "still want this?" email, then leave the list. Members and funding applicants are always kept. This is built in Kit and paused, waiting for your approval.</p></div>
+   <div><h4>4. Measure clicks, not opens</h4><p>Report unique clicks each week, because Apple Mail inflates open rates. Target: back above 1.5% on the main list.</p></div>
+   <div><h4>5. Test the inbox</h4><p>Send each issue to test inboxes at Gmail, Outlook and Yahoo first to see where it lands, and fix any problems before the real send.</p></div>
+   <div><h4>Proof it works</h4><p>The funding list already did this by accident: it had no sales blocks, and it recovered to 26% to 31% opens within weeks.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="plan">
+ <div class="w">
+  <div class="eyebrow">Timeline</div>
+  <h2>Four phases from your go-ahead.</h2>
+  <div class="scroll"><table>
+   <tr><th>Phase</th><th>When</th><th>What ships</th></tr>
+   <tr><td><b>0. Repair</b></td><td>December</td><td>The five sending fixes above, on Kit, on the current list.</td></tr>
+   <tr><td><b>1. The home</b></td><td>Weeks 1 to 4 after approval</td><td>smebrief.co.za on WordPress with home, issue pages with the 50% gate, archive, sign-up and preferences. The 95 past issues move across, Kit sync goes live, and the old /newsletter/ links redirect.</td></tr>
+   <tr><td><b>2. What makes it ours</b></td><td>Weeks 5 to 8</td><td>Topic following and topic archives, Funding Alerts matched to each reader, and polls.</td></tr>
+   <tr><td><b>3. Reach and revenue</b></td><td>Weeks 9 to 12</td><td>Listen version, WhatsApp delivery, sponsor slots and the advertise page.</td></tr>
+  </table></div>
+  <p style="margin-top:14px">Everything is built and tested on a copy first. Nothing goes live without sign-off.</p>
+ </div>
+</section>
+
+<section id="decide">
+ <div class="w">
+  <div class="eyebrow">Decisions and risks</div>
+  <h2>What we need from you.</h2>
+  <div class="answer">
+   <h3>Decisions</h3>
+   <ol>
+    <li><b>Approve smebrief.co.za as the newsletter's home</b>, with the newsletter as the free front door and membership as "go deeper".</li>
+    <li><b>Approve one promotion per issue</b>, starting with the next send.</li>
+    <li><b>Approve retiring the silent subscribers</b>, keeping all members and funding applicants.</li>
+    <li><b>Approve Option A</b> (WordPress plus Kit), subject to the hosting and Kit costs we will bring back to you.</li>
+   </ol>
+  </div>
+  <div class="not">
+   <div><b>Risk: a smaller list</b><p>Retiring silent subscribers lowers the headline number. Mitigation: we report active readers and clicks, which is what sponsors value.</p></div>
+   <div><b>Risk: fewer member sign-ups from email</b><p>We give up two of the three sales blocks. Mitigation: the remaining one is matched to the reader, and the current blocks earn almost no clicks (0.2%).</p></div>
+   <div><b>Risk: two sites to run</b><p>A second site is more to maintain. Mitigation: same host, same team and the same funding data feeding both.</p></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="w">Sources: Kit broadcast reports (sends from 18 Aug to 8 Dec 2026, main weekly list and funding list); DNS records for both domains checked 8 Dec 2026; theopenletter.io viewed 8 Dec 2026. The design screenshots are mockups with sample content.</div>
+</footer>
+</body>
+</html>
